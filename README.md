@@ -8,7 +8,7 @@ and a CRM that won the UNAB Venture Challenge.
 
 🔗 **[joserraldo.github.io](https://joserraldo.github.io)** · [Download CV](https://joserraldo.github.io/cv/CV_Jose_Tellez_Prada_ES.pdf) · [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-alejandro-t%C3%A9llez-prada-489312366/) · [Email](mailto:Joseale2006@gmail.com)
 
-Systems Engineering @ UNAB · GPA 4.61/5.0 · Open to remote roles, internships and freelance (CO / US)
+Systems Engineering @ UNAB · GPA 4.61/5.0 · [AWS Academy, Cisco and Disney credentials](https://www.credly.com/users/jose-alejandro-tellez-prada)
 
 ---
 
@@ -38,6 +38,11 @@ company runs separately on the same platform, and the driver's phone becomes the
 and built the wallet, dynamic QR, driver mode and brand. **88 automated tests.**
 `Kotlin Multiplatform (Android + iOS) · Laravel 12 · Filament · MapLibre · HMAC-SHA256 QR, 60s single-use · double-entry ledger`
 *(team of 3)*
+
+### Interactive projects
+
+- **[Solar Shield](https://nasa-space-apps-2026.santiago031541.workers.dev)** · [Source](https://github.com/Joserraldo/nasa-space-apps-2026) — Our six-person team built a Mars mission game for NASA Space Apps 2026. I worked on expert agents, integration, testing and deployment.
+- **[Asistente UNAB 360](https://github.com/Joserraldo/chatbot-academico-unab)** · [Video](https://youtu.be/iAiiowTgKYs) — Students can check grades, review assignments and reserve rooms. I built the data services, seven n8n workflows and the academic risk model using synthetic records.
 
 ### Models that left the notebook
 - **[damaged_eggs_CNN](https://github.com/Joserraldo/damaged_eggs_CNN)** — YOLOv8n trained on Colab, served with FastAPI on EC2, consumed from an Expo app. Spots good vs. cracked eggs from a phone.
