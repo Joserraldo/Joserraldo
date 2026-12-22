@@ -1,6 +1,6 @@
 # José Alejandro Téllez Prada · @Joserraldo
 
-**Full-stack developer · AI agent orchestration** — Bucaramanga, Colombia 🇨🇴
+**Full-stack developer · AI agent orchestration · Meta Tech Provider at [Koralion](https://koralion.org)** — Bucaramanga, Colombia 🇨🇴
 
 I plan the architecture, split the work across AI agents and review what they ship.
 That is how I build complete products: my own SaaS, a mobility platform for Bucaramanga,
@@ -9,6 +9,78 @@ and a CRM that won the UNAB Venture Challenge.
 🔗 **[joserraldo.github.io](https://joserraldo.github.io)** · [Download CV](https://joserraldo.github.io/cv/CV_Jose_Tellez_Prada_ES.pdf) · [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-alejandro-t%C3%A9llez-prada-489312366/) · [Email](mailto:Joseale2006@gmail.com)
 
 Systems Engineering @ UNAB · GPA 4.61/5.0 · [AWS Academy, Cisco and Disney credentials](https://www.credly.com/users/jose-alejandro-tellez-prada)
+
+---
+
+## 🖼️ Client work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://koralion.org"><img src="assets/koralion.gif" alt="Koralion" width="100%"></a>
+<h3><a href="https://koralion.org">Koralion</a></h3>
+Our agency, with Erick García. <b>We are proud to be a Meta Tech Provider</b>: WhatsApp AI assistants, custom software and digital marketing.
+</td>
+<td width="50%" valign="top">
+<a href="https://themazon.com"><img src="assets/themazon.gif" alt="THE MAZON" width="100%"></a>
+<h3><a href="https://themazon.com">THE MAZON</a></h3>
+Digital-services store with Bold payments, wallet, reseller network and gamification: tokens, streaks, medals and rewards.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hidrolavados.com"><img src="assets/hidrolavados.gif" alt="Hidrolavados Solution" width="100%"></a>
+<h3><a href="https://hidrolavados.com">Hidrolavados Solution</a></h3>
+Kärcher Gold Partner shop: website, repair orders, unit-level parts inventory and a technician app. <a href="https://joserraldo.github.io/#hidrolavados">Case study</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://inmasdecolombia.com"><img src="assets/inmas.gif" alt="INMAS de Colombia" width="100%"></a>
+<h3><a href="https://inmasdecolombia.com">INMAS de Colombia</a></h3>
+Industrial catalog with a staff admin panel, technical sheets, quote requests and system emails. <a href="https://joserraldo.github.io/#inmas">Case study</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://andkloz.com"><img src="assets/andkloz-atelier.gif" alt="Andkloz Atelier" width="100%"></a>
+<h3><a href="https://andkloz.com">Andkloz Atelier</a></h3>
+Fashion atelier catalog: corsets, dresses, sets and a bridal collection.
+</td>
+<td width="50%" valign="top">
+<a href="https://andkloz.com/crochet"><img src="assets/andkloz-art.gif" alt="Andkloz Art" width="100%"></a>
+<h3><a href="https://andkloz.com/crochet">Andkloz Art</a></h3>
+Its crochet sister brand, with its own identity and amigurumi catalog.
+</td>
+</tr>
+</table>
+
+## 🚀 Products and competitions
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cdeunab.lat/conecta"><img src="assets/cde.gif" alt="CDE Conecta" width="100%"></a>
+<h3><a href="https://cdeunab.lat/conecta">CDE Conecta</a></h3>
+Winner, UNAB Venture Challenge 2026. CRM with four specialist agents behind a router.
+</td>
+<td width="50%" valign="top">
+<a href="https://calaut.pro"><img src="assets/calaut.gif" alt="Calaut.pro" width="100%"></a>
+<h3><a href="https://calaut.pro">Calaut.pro</a></h3>
+My B2B SaaS: each business gets its own page with online booking, calendar and CRM.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JaimeMrF/bus_unab"><img src="assets/bucaratransit.gif" alt="BUCARATRANSIT" width="100%"></a>
+<h3><a href="https://github.com/JaimeMrF/bus_unab">BUCARATRANSIT</a></h3>
+Live buses, prepaid wallet and QR fares for Bucaramanga. Team of 3.
+</td>
+<td width="50%" valign="top">
+<a href="https://solar-shield.web-ap.workers.dev/play?lang=en"><img src="assets/solar.gif" alt="Solar Shield" width="100%"></a>
+<h3><a href="https://solar-shield.web-ap.workers.dev/play?lang=en">Solar Shield</a></h3>
+Mars colony game for NASA Space Apps 2026, team of 6. <a href="https://github.com/Joserraldo/nasa-space-apps-2026">Source</a>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -41,7 +113,7 @@ and built the wallet, dynamic QR, driver mode and brand. **88 automated tests.**
 
 ### Interactive projects
 
-- **[Solar Shield](https://nasa-space-apps-2026.santiago031541.workers.dev)** · [Source](https://github.com/Joserraldo/nasa-space-apps-2026) — Our six-person team built a Mars mission game for NASA Space Apps 2026. I worked on expert agents, integration, testing and deployment.
+- **[Solar Shield](https://solar-shield.web-ap.workers.dev/play?lang=en)** · [Source](https://github.com/Joserraldo/nasa-space-apps-2026) — Our six-person team built a Mars mission game for NASA Space Apps 2026. I worked on expert agents, integration, testing and deployment.
 - **[Asistente UNAB 360](https://github.com/Joserraldo/chatbot-academico-unab)** · [Video](https://youtu.be/iAiiowTgKYs) — Students can check grades, review assignments and reserve rooms. I built the data services, seven n8n workflows and the academic risk model using synthetic records.
 
 ### Models that left the notebook
@@ -52,7 +124,7 @@ and built the wallet, dynamic QR, driver mode and brand. **88 automated tests.**
 
 ### Hackathon & client work
 - **[Factory OS](https://factoryos-beta.netlify.app)** ([code](https://github.com/Joserraldo/FactoryFlow-ERP)) — real-time industrial monitoring built at Hackathon Colombia 5.0: anomaly detection, alerts and natural-language queries over simulated sensors.
-- **Hidrolavados** — platform for a Kärcher Gold Partner pressure-washer shop: catalog, rentals, repair tracking and photo receipts. `Next.js · Firebase · Supabase · Cloudflare Workers` *(private)*
+- **Hidrolavados** — platform for a Kärcher Gold Partner pressure-washer shop: catalog, rentals, repair tracking and photo receipts. `Next.js · Supabase · Cloudflare Workers · Android` *(private)*
 - **[Urban Mobility Hub](https://github.com/Joserraldo/urban-mobility-hub)** — PWA for rental, sale and delivery of urban vehicles, with helmet detection (YOLOv8n-ONNX) running in the browser.
 - Freelance storefronts shipped end to end: [K-Skin BGA](https://kskin-bga.vercel.app), [Bordados Zapatoca](https://bordados-zapatoca.vercel.app).
 
