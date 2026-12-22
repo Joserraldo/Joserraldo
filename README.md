@@ -8,7 +8,7 @@ and a CRM that won the UNAB Venture Challenge.
 
 🔗 **[joserraldo.github.io](https://joserraldo.github.io)** · [Download CV](https://joserraldo.github.io/cv/CV_Jose_Tellez_Prada_ES.pdf) · [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-alejandro-t%C3%A9llez-prada-489312366/) · [Email](mailto:Joseale2006@gmail.com)
 
-Systems Engineering @ UNAB · GPA 4.61/5.0 · [AWS Academy, Cisco and Disney credentials](https://www.credly.com/users/jose-alejandro-tellez-prada)
+Systems Engineering @ UNAB · GPA 4.59/5.0 · [AWS Academy, Cisco and Disney credentials](https://www.credly.com/users/jose-alejandro-tellez-prada)
 
 ---
 
